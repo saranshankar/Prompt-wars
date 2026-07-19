@@ -1,0 +1,14 @@
+{
+  "zones": [
+    { "id": "gate_1", "name": "Gate 1", "type": "gate", "capacity": 500, "x": 10, "y": 50, "adj": ["concourse_a"] },
+    { "id": "gate_2", "name": "Gate 2", "type": "gate", "capacity": 500, "x": 90, "y": 50, "adj": ["concourse_b"] },
+    { "id": "concourse_a", "name": "Concourse A", "type": "concourse", "capacity": 2000, "x": 30, "y": 50, "adj": ["gate_1", "section_101", "food_court_1", "restroom_1"] },
+    { "id": "concourse_b", "name": "Concourse B", "type": "concourse", "capacity": 2000, "x": 70, "y": 50, "adj": ["gate_2", "section_102", "food_court_2", "restroom_2"] },
+    { "id": "section_101", "name": "Section 101", "type": "seating", "capacity": 1500, "x": 40, "y": 30, "adj": ["concourse_a"] },
+    { "id": "section_102", "name": "Section 102", "type": "seating", "capacity": 1500, "x": 60, "y": 30, "adj": ["concourse_b"] },
+    { "id": "food_court_1", "name": "Food Court North", "type": "concession", "capacity": 300, "x": 30, "y": 70, "adj": ["concourse_a"] },
+    { "id": "food_court_2", "name": "Food Court South", "type": "concession", "capacity": 300, "x": 70, "y": 70, "adj": ["concourse_b"] },
+    { "id": "restroom_1", "name": "Restroom A (Accessible)", "type": "restroom", "capacity": 50, "x": 20, "y": 60, "adj": ["concourse_a"] },
+    { "id": "restroom_2", "name": "Restroom B", "type": "restroom", "capacity": 50, "x": 80, "y": 60, "adj": ["concourse_b"] }
+  ]
+}
